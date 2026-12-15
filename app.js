@@ -11,83 +11,65 @@
    sin reiniciar el decodificador ni poner la pantalla en negro.
    ========================================================================== */
 const CLOUD_VIDEO_URLS = {
-  // 1. VIDEOFOLIO -> Social Media (Vertical 9:16 - 720p H.264 + AAC optimizado)
+  // 1. VIDEOFOLIO -> Social Media (Vertical 9:16 - H.264 + AAC faststart en Cloudflare)
   "social-media": [
-    "https://res.cloudinary.com/bdyq2cm3/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/v1794956266/CHICARUBIO_LETRAS.mp4"
+    "https://portfolioapp.sofiadenisse-lab.workers.dev/videos/social-1.mp4"
   ],
 
-  // 2. VIDEOFOLIO -> Real Estate (Vertical 9:16 - 720p H.264 + AAC optimizado)
+  // 2. VIDEOFOLIO -> Real Estate (Vertical 9:16 - H.264 + AAC faststart en Cloudflare)
   "real-estate": [
-    "https://res.cloudinary.com/bdyq2cm3/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/v1794955618/galpon_edit_original_-_FG.mp4",
-    "https://res.cloudinary.com/bdyq2cm3/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/v1794955612/240_correccion.mp4",
-    "https://res.cloudinary.com/bdyq2cm3/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/v1794955579/la_alameda_reel.mp4"
+    "https://portfolioapp.sofiadenisse-lab.workers.dev/videos/realestate-1.mp4",
+    "https://portfolioapp.sofiadenisse-lab.workers.dev/videos/realestate-2.mp4",
+    "https://portfolioapp.sofiadenisse-lab.workers.dev/videos/realestate-3.mp4"
   ],
 
-  // 3. VIDEOFOLIO -> Marca Personal (Vertical 9:16 - 720p H.264 + AAC optimizado)
+  // 3. VIDEOFOLIO -> Marca Personal (Vertical 9:16 - H.264 + AAC faststart en Cloudflare)
   "marca-personal": [
-    "https://res.cloudinary.com/bdyq2cm3/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/v1794955229/reel_31.mp4",
-    "https://res.cloudinary.com/bdyq2cm3/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/v1794955222/ali_-_4.mp4",
-    "https://res.cloudinary.com/bdyq2cm3/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/v1794955205/REEL_37.mp4"
+    "https://portfolioapp.sofiadenisse-lab.workers.dev/videos/marca-1.mp4",
+    "https://portfolioapp.sofiadenisse-lab.workers.dev/videos/marca-2.mp4",
+    "https://portfolioapp.sofiadenisse-lab.workers.dev/videos/marca-3.mp4"
   ],
 
-  // 4. VIDEOFOLIO -> Gastronomía (Vertical 9:16 - 720p H.264 + AAC optimizado)
+  // 4. VIDEOFOLIO -> Gastronomía (Vertical 9:16 - H.264 + AAC faststart en Cloudflare)
   "gastronomia": [
-    "https://res.cloudinary.com/bdyq2cm3/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/v1794954959/pochi_reel_2.mp4",
-    "https://res.cloudinary.com/bdyq2cm3/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/v1794954946/POCHI_SORTEO_2.mp4"
+    "https://portfolioapp.sofiadenisse-lab.workers.dev/videos/gastronomia-1.mp4",
+    "https://portfolioapp.sofiadenisse-lab.workers.dev/videos/gastronomia-2.mp4"
   ],
 
-  // 5. VIDEOFOLIO -> Entrenamiento (Vertical 9:16 - 720p H.264 + AAC optimizado)
+  // 5. VIDEOFOLIO -> Entrenamiento (Vertical 9:16 - H.264 + AAC faststart en Cloudflare)
   "entrenamiento": [
-    "https://res.cloudinary.com/bdyq2cm3/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/v1794954523/sabores_clau_bora.mp4",
-    "https://res.cloudinary.com/bdyq2cm3/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/v1794954447/REMAKE_BORA_28.09.mp4",
-    "https://res.cloudinary.com/bdyq2cm3/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/v1794954445/BORA_LUNES_7.9.mp4",
-    "https://res.cloudinary.com/bdyq2cm3/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/v1794954324/SIN_RESULTADOS_BORA_-_Trim.mp4"
+    "https://portfolioapp.sofiadenisse-lab.workers.dev/videos/entrenamiento-1.mp4",
+    "https://portfolioapp.sofiadenisse-lab.workers.dev/videos/entrenamiento-2.mp4",
+    "https://portfolioapp.sofiadenisse-lab.workers.dev/videos/entrenamiento-3.mp4",
+    "https://portfolioapp.sofiadenisse-lab.workers.dev/videos/entrenamiento-4.mp4"
   ],
 
-  // 6. VIDEOFOLIO -> Distribuidora (Vertical 9:16 - 720p H.264 + AAC optimizado)
+  // 6. VIDEOFOLIO -> Distribuidora (Vertical 9:16 - H.264 + AAC faststart en Cloudflare)
   "distribuidora": [
-    "https://res.cloudinary.com/bdyq2cm3/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/v1794953842/JUDAS_ULT_VERS.mp4",
-    "https://res.cloudinary.com/bdyq2cm3/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/v1794953806/pelea_chsime.mp4"
+    "https://portfolioapp.sofiadenisse-lab.workers.dev/videos/distribuidora-1.mp4",
+    "https://portfolioapp.sofiadenisse-lab.workers.dev/videos/distribuidora-2.mp4"
   ],
 
-  // 7. VIDEOFOLIO -> YouTube (Horizontal 16:9 - Ya codificado en 720p H.264 + AAC)
+  // 7. VIDEOFOLIO -> YouTube (Horizontal 16:9 - H.264 + AAC faststart en Cloudflare o link de YouTube)
   "youtube": [
-    "https://res.cloudinary.com/bdyq2cm3/video/upload/v1794961893/ytb_6.mp4"
+    "https://portfolioapp.sofiadenisse-lab.workers.dev/videos/youtube-1.mp4"
   ],
 
-  // 8. DJ -> Grabaciones (Vertical 9:16 - 720p H.264 + AAC optimizado)
+  // 8. DJ -> Grabaciones (Vertical 9:16 - H.264 + AAC faststart en Cloudflare)
   "grabaciones": [
-    "https://res.cloudinary.com/bdyq2cm3/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/v1794953292/IMG_0799_1.mp4",
-    "https://res.cloudinary.com/bdyq2cm3/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/v1794953268/IMG_0789_1.mp4",
-    "https://res.cloudinary.com/bdyq2cm3/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/v1794953264/IMG_0786_2.mp4",
-    "https://res.cloudinary.com/bdyq2cm3/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/v1794953257/IMG_0782.mp4",
-    "https://res.cloudinary.com/bdyq2cm3/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/v1794953189/IMG_0800_1.mp4"
+    "https://portfolioapp.sofiadenisse-lab.workers.dev/videos/dj-1.mp4",
+    "https://portfolioapp.sofiadenisse-lab.workers.dev/videos/dj-2.mp4",
+    "https://portfolioapp.sofiadenisse-lab.workers.dev/videos/dj-3.mp4",
+    "https://portfolioapp.sofiadenisse-lab.workers.dev/videos/dj-4.mp4",
+    "https://portfolioapp.sofiadenisse-lab.workers.dev/videos/dj-5.mp4"
   ],
 
-  // 9. DJ -> Video Sets (Horizontal 16:9 - Próximos sets de YouTube o Cloudinary)
+  // 9. DJ -> Video Sets (Horizontal 16:9 - Próximos sets de YouTube o MP4)
   "video-sets": []
 };
 
 function optimizeCloudVideoUrl(rawUrl) {
-  const trimmed = (rawUrl || '').trim();
-  if (!trimmed) return '';
-  if (trimmed.includes('res.cloudinary.com') && trimmed.includes('/video/upload/')) {
-    if (trimmed.includes('ytb_6.mp4')) {
-      return 'https://res.cloudinary.com/bdyq2cm3/video/upload/v1794961893/ytb_6.mp4';
-    }
-    let url = trimmed.replace(/\.mov$/i, '.mp4');
-    if (url.includes('/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/')) {
-      return url;
-    }
-    url = url.replace('/video/upload/vc_h264,q_auto/', '/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/');
-    url = url.replace('/video/upload/q_auto,f_auto/', '/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/');
-    url = url.replace('/video/upload/f_auto,q_auto/', '/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/');
-    if (!url.includes('/video/upload/c_limit,w_720')) {
-      url = url.replace('/video/upload/', '/video/upload/c_limit,w_720,vc_h264,ac_aac,q_auto/');
-    }
-    return url;
-  }
-  return trimmed;
+  return (rawUrl || '').trim();
 }
 
 function getYouTubeEmbedUrl(url) {
