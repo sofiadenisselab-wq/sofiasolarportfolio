@@ -2597,3 +2597,502 @@ html, body {
 }
 
 
+/* ==========================================================================
+   CUSTOM BRAND PALETTE: MERLOT (#611D35) + WHITE  /  PETAL REVERIE (#F4C9D6) + BLACK
+   ========================================================================== */
+:root {
+  /* Modo Noche: Merlot (#611D35) + Letras Blancas (#FFFFFF) */
+  --bg-pitch-black: #611D35;
+  --merlot-base: #611D35;
+  --merlot-deep: #4A1427;
+  --merlot-darkest: #380E1D;
+  --text-pure-white: #FFFFFF;
+  --text-silver-grey: rgba(255, 255, 255, 0.84);
+  --text-muted: rgba(255, 255, 255, 0.68);
+  --text-body: #FFFFFF;
+
+  /* Burbujas 3D sobre Merlot */
+  --bubble-fill: rgba(255, 255, 255, 0.10);
+  --bubble-border: 1px solid rgba(255, 255, 255, 0.28);
+  --bubble-highlight-top: inset 0 2px 4px rgba(255, 255, 255, 0.36);
+  --bubble-shadow-bottom: inset 0 -3px 6px rgba(45, 10, 22, 0.55);
+  --bubble-drop-shadow: 0 10px 26px rgba(40, 8, 19, 0.45);
+  --bubble-hover-glow: inset 0 3px 6px rgba(255, 255, 255, 0.52), inset 0 -3px 6px rgba(45, 10, 22, 0.5);
+  --bubble-chromatic-rim: 0 0 20px rgba(244, 201, 214, 0.32), 0 12px 30px rgba(38, 8, 18, 0.55);
+  --jelly-depressed-shadow: inset 0 5px 12px rgba(42, 9, 21, 0.75), inset 0 -1px 3px rgba(255, 255, 255, 0.25), inset 0 2px 4px rgba(255, 255, 255, 0.5), 0 2px 8px rgba(40, 8, 19, 0.65);
+}
+
+html, body, .living-bg-container {
+  background-color: #611D35;
+  color: #FFFFFF;
+}
+
+/* Auras orgánicas cálidas sobre Merlot (reemplaza azul/violeta frío) */
+.mesh-aura.aura-violet {
+  background: radial-gradient(circle, rgba(154, 48, 86, 0.55) 0%, rgba(154, 48, 86, 0.25) 45%, transparent 75%);
+  opacity: 0.55;
+}
+.mesh-aura.aura-magenta {
+  background: radial-gradient(circle, rgba(244, 201, 214, 0.24) 0%, rgba(186, 78, 114, 0.16) 45%, transparent 75%);
+  opacity: 0.5;
+}
+.mesh-aura.aura-cyan {
+  background: radial-gradient(circle, rgba(58, 13, 29, 0.65) 0%, rgba(58, 13, 29, 0.30) 45%, transparent 78%);
+  opacity: 0.6;
+}
+
+.avatar-container {
+  background-color: #4A1427;
+  border-color: rgba(255, 255, 255, 0.38);
+  box-shadow: inset 0 2px 4px rgba(255, 255, 255, 0.28),
+              0 14px 36px rgba(40, 8, 19, 0.65);
+}
+
+.profile-name {
+  color: #FFFFFF;
+  text-shadow: 0 4px 16px rgba(42, 9, 21, 0.55);
+}
+
+.profile-subtitle {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.lang-btn {
+  color: rgba(255, 255, 255, 0.72);
+}
+.lang-btn.active {
+  color: #FFFFFF;
+  background: rgba(255, 255, 255, 0.22);
+}
+.lang-sep {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.nested-main-text,
+.nested-indicator-icon,
+.nested-sub-btn,
+.nested-sub-arrow,
+.footer-pricing-shortcut {
+  color: #FFFFFF;
+}
+
+.nested-sub-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.22);
+  box-shadow: inset 0 2px 4px rgba(255, 255, 255, 0.22),
+              0 4px 14px rgba(40, 8, 19, 0.35);
+}
+
+.nested-sub-btn:hover {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+/* Modales & Tarifario en Merlot (#611D35) con letras blancas */
+.role-modal-backdrop,
+.sheet-backdrop {
+  background: rgba(56, 14, 29, 0.78);
+}
+
+.role-modal-card {
+  background: rgba(82, 23, 44, 0.96);
+  border-color: rgba(255, 255, 255, 0.28);
+  box-shadow: inset 0 2px 4px rgba(255, 255, 255, 0.3),
+              inset 0 -3px 6px rgba(40, 8, 19, 0.55),
+              0 25px 70px rgba(35, 7, 17, 0.75);
+  color: #FFFFFF;
+}
+
+.role-title,
+.role-lead,
+.role-section-title,
+.role-item-title,
+.role-item-row,
+.role-subtitle,
+.role-section-focus {
+  color: #FFFFFF;
+}
+
+.role-section-focus,
+.role-subtitle {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.role-section-box {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+.pricing-sheet {
+  background: rgba(82, 23, 44, 0.96);
+  color: #FFFFFF;
+  border-color: rgba(255, 255, 255, 0.26);
+  box-shadow: inset 0 2px 5px rgba(255, 255, 255, 0.28),
+              0 26px 70px rgba(35, 7, 17, 0.78);
+}
+
+.modal-orb-violet {
+  background: radial-gradient(circle, rgba(168, 56, 95, 0.52) 0%, transparent 70%);
+}
+.modal-orb-magenta {
+  background: radial-gradient(circle, rgba(244, 201, 214, 0.24) 0%, transparent 70%);
+}
+.modal-orb-cyan {
+  background: radial-gradient(circle, rgba(58, 13, 29, 0.58) 0%, transparent 70%);
+}
+
+.pricing-tab,
+.pricing-tier-btn {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.pricing-card-item {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: rgba(255, 255, 255, 0.22);
+  box-shadow: inset 0 2px 4px rgba(255, 255, 255, 0.22),
+              inset 0 -3px 6px rgba(45, 10, 22, 0.45),
+              0 10px 24px rgba(38, 8, 18, 0.38);
+}
+
+.pricing-info-banner {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.2);
+  color: #FFFFFF;
+}
+
+.banner-text,
+.plan-ideal,
+.plan-features-list li,
+.plan-period {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Reproductor de video y carrusel de moda en Merlot */
+#feed-view,
+#carousel-view,
+.feed-device-wrapper,
+.carousel-device-wrapper,
+.video-slide,
+.tiktok-video,
+.carousel-slide,
+.carousel-img,
+.hplayer,
+.hplayer-stage,
+.hplayer-video {
+  background-color: #4A1427;
+  background: #4A1427;
+}
+
+#feed-view.active,
+#carousel-view.active {
+  background: radial-gradient(circle at 50% 50%, #611D35 0%, #3E0F20 100%);
+}
+
+.feed-top-bar,
+.carousel-top-bar {
+  background: linear-gradient(180deg, rgba(61, 16, 32, 0.85) 0%, rgba(61, 16, 32, 0) 100%);
+}
+
+.carousel-bottom-box {
+  background: rgba(74, 20, 39, 0.85);
+  border-color: rgba(255, 255, 255, 0.24);
+  color: #FFFFFF;
+}
+
+.carousel-caption,
+.hplayer-meta,
+.hplayer-caption,
+.hplayer-counter,
+.feed-empty-state {
+  color: #FFFFFF;
+}
+
+
+/* ==========================================================================
+   MODO SOL: PETAL REVERIE (#F4C9D6) + LETRAS NEGRAS (#111111)
+   ========================================================================== */
+[data-theme="sol"] {
+  --bg-pitch-black: #F4C9D6;
+  --text-pure-white: #111111;
+  --text-silver-grey: #262626;
+  --text-muted: #3A3A3A;
+  --text-body: #111111;
+
+  --bubble-fill: rgba(255, 245, 248, 0.56);
+  --bubble-border: 1px solid rgba(17, 17, 17, 0.16);
+  --bubble-highlight-top: inset 0 2px 4px rgba(255, 255, 255, 0.85);
+  --bubble-shadow-bottom: inset 0 -2px 5px rgba(155, 92, 114, 0.20);
+  --bubble-drop-shadow: 0 8px 22px rgba(125, 65, 86, 0.14);
+  --bubble-hover-glow: inset 0 3px 6px rgba(255, 255, 255, 0.95), inset 0 -2px 5px rgba(155, 92, 114, 0.2);
+  --bubble-chromatic-rim: 0 0 18px rgba(97, 29, 53, 0.16), 0 10px 24px rgba(125, 65, 86, 0.18);
+  --jelly-depressed-shadow: inset 0 4px 10px rgba(125, 65, 86, 0.28), inset 0 1px 2px rgba(255, 255, 255, 0.8), 0 2px 6px rgba(125, 65, 86, 0.16);
+}
+
+[data-theme="sol"],
+[data-theme="sol"] body,
+[data-theme="sol"] .living-bg-container {
+  background-color: #F4C9D6 !important;
+  color: #111111 !important;
+}
+
+/* Auras rosadas cálidas suaves sobre Petal Reverie */
+[data-theme="sol"] .mesh-aura.aura-violet {
+  background: radial-gradient(circle, rgba(255, 240, 245, 0.75) 0%, rgba(255, 240, 245, 0.25) 45%, transparent 75%);
+  opacity: 0.7;
+}
+[data-theme="sol"] .mesh-aura.aura-magenta {
+  background: radial-gradient(circle, rgba(232, 157, 180, 0.55) 0%, rgba(232, 157, 180, 0.20) 45%, transparent 75%);
+  opacity: 0.55;
+}
+[data-theme="sol"] .mesh-aura.aura-cyan {
+  background: radial-gradient(circle, rgba(252, 226, 232, 0.70) 0%, rgba(252, 226, 232, 0.25) 45%, transparent 75%);
+  opacity: 0.65;
+}
+
+[data-theme="sol"] .avatar-container {
+  background-color: #E9B6C6;
+  border-color: rgba(17, 17, 17, 0.22);
+  box-shadow: inset 0 2px 4px rgba(255, 255, 255, 0.6),
+              0 12px 30px rgba(97, 29, 53, 0.18);
+}
+
+[data-theme="sol"] .profile-name,
+[data-theme="sol"] .nested-main-text {
+  text-shadow: none !important;
+}
+
+[data-theme="sol"] .lang-switcher,
+[data-theme="sol"] .theme-toggle-btn,
+[data-theme="sol"] .role-pill-btn,
+[data-theme="sol"] .social-bubble-btn,
+[data-theme="sol"] .nested-main-btn {
+  background: rgba(255, 246, 249, 0.62);
+  border: 1px solid rgba(17, 17, 17, 0.16);
+  box-shadow: inset 0 2px 4px rgba(255, 255, 255, 0.9),
+              0 6px 18px rgba(115, 58, 78, 0.12);
+  color: #111111 !important;
+}
+
+[data-theme="sol"] .footer-pricing-shortcut {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  color: #111111 !important;
+}
+
+[data-theme="sol"] .nested-sub-btn {
+  background: rgba(255, 248, 250, 0.74);
+  border: 1px solid rgba(17, 17, 17, 0.14);
+  box-shadow: inset 0 1px 3px rgba(255, 255, 255, 0.9),
+              0 4px 12px rgba(115, 58, 78, 0.08);
+  color: #111111 !important;
+}
+
+[data-theme="sol"] .nested-sub-btn:hover {
+  background: rgba(255, 255, 255, 0.9);
+  border-color: rgba(17, 17, 17, 0.32);
+}
+
+[data-theme="sol"] .lang-btn {
+  color: rgba(17, 17, 17, 0.65) !important;
+}
+
+[data-theme="sol"] .lang-btn.active {
+  color: #111111 !important;
+  background: rgba(255, 255, 255, 0.82);
+  text-shadow: none;
+}
+
+/* Íconos sociales en negro nítido sobre Petal Reverie */
+[data-theme="sol"] .btn-wa,
+[data-theme="sol"] .btn-mail,
+[data-theme="sol"] .btn-ig,
+[data-theme="sol"] .btn-yt,
+[data-theme="sol"] .nested-sub-arrow {
+  color: #111111 !important;
+}
+
+/* Todos los textos de Modo Sol en negro puro (#111111) */
+[data-theme="sol"] .profile-name,
+[data-theme="sol"] .profile-subtitle,
+[data-theme="sol"] .role-pill-btn,
+[data-theme="sol"] .nested-main-text,
+[data-theme="sol"] .nested-indicator-icon,
+[data-theme="sol"] .nested-sub-btn,
+[data-theme="sol"] .nested-sub-btn span,
+[data-theme="sol"] .footer-pricing-shortcut,
+[data-theme="sol"] .footer-pricing-shortcut span,
+[data-theme="sol"] .role-modal-card,
+[data-theme="sol"] .role-title,
+[data-theme="sol"] .role-subtitle,
+[data-theme="sol"] .role-lead,
+[data-theme="sol"] .role-section-title,
+[data-theme="sol"] .role-section-focus,
+[data-theme="sol"] .role-items-list,
+[data-theme="sol"] .role-item-row,
+[data-theme="sol"] .role-item-title,
+[data-theme="sol"] .sheet-title,
+[data-theme="sol"] .sheet-tag,
+[data-theme="sol"] .pricing-tab,
+[data-theme="sol"] .pricing-tier-btn,
+[data-theme="sol"] .pricing-info-banner,
+[data-theme="sol"] .banner-title,
+[data-theme="sol"] .banner-text,
+[data-theme="sol"] .plan-name,
+[data-theme="sol"] .plan-period,
+[data-theme="sol"] .plan-ideal,
+[data-theme="sol"] .plan-features-list li,
+[data-theme="sol"] .plan-features-list li span,
+[data-theme="sol"] .plan-card-action-btn,
+[data-theme="sol"] .plan-card-action-btn span,
+[data-theme="sol"] .sheet-close-btn,
+[data-theme="sol"] .modal-close-btn {
+  color: #111111 !important;
+}
+
+/* Modales & Tarifario en Petal Reverie (#F4C9D6) con letras negras */
+[data-theme="sol"] .role-modal-backdrop,
+[data-theme="sol"] .sheet-backdrop {
+  background: rgba(17, 17, 17, 0.45);
+}
+
+[data-theme="sol"] .role-modal-card,
+[data-theme="sol"] .pricing-sheet {
+  background: #F4C9D6;
+  border: 1px solid rgba(17, 17, 17, 0.16);
+  box-shadow: 0 20px 60px rgba(97, 29, 53, 0.25);
+}
+
+[data-theme="sol"] .modal-orb-violet {
+  background: radial-gradient(circle, rgba(255, 244, 247, 0.7) 0%, transparent 70%);
+}
+[data-theme="sol"] .modal-orb-magenta {
+  background: radial-gradient(circle, rgba(232, 160, 182, 0.45) 0%, transparent 70%);
+}
+[data-theme="sol"] .modal-orb-cyan {
+  background: radial-gradient(circle, rgba(255, 232, 238, 0.65) 0%, transparent 70%);
+}
+
+[data-theme="sol"] .role-section-box,
+[data-theme="sol"] .pricing-card-item,
+[data-theme="sol"] .pricing-info-banner {
+  background: rgba(255, 248, 250, 0.72);
+  border-color: rgba(17, 17, 17, 0.14);
+  box-shadow: 0 6px 18px rgba(115, 58, 78, 0.1);
+}
+
+[data-theme="sol"] .pricing-tabs-nav,
+[data-theme="sol"] .pricing-tier-toggle {
+  background: rgba(255, 246, 249, 0.68);
+  border: 1px solid rgba(17, 17, 17, 0.14);
+}
+
+[data-theme="sol"] .pricing-tab.active,
+[data-theme="sol"] .pricing-tier-btn.active {
+  background: #111111 !important;
+  color: #FFFFFF !important;
+  border-color: #111111 !important;
+  box-shadow: 0 4px 14px rgba(17, 17, 17, 0.22);
+}
+
+[data-theme="sol"] .plan-card-action-btn {
+  background: rgba(255, 255, 255, 0.78);
+  border-color: rgba(17, 17, 17, 0.2);
+}
+
+[data-theme="sol"] .plan-card-action-btn:hover {
+  background: #111111;
+  color: #FFFFFF !important;
+}
+
+[data-theme="sol"] .plan-card-action-btn:hover span {
+  color: #FFFFFF !important;
+}
+
+[data-theme="sol"] .sheet-close-btn,
+[data-theme="sol"] .modal-close-btn {
+  background: rgba(255, 248, 250, 0.8);
+  border-color: rgba(17, 17, 17, 0.18);
+}
+
+[data-theme="sol"] .sheet-drag-handle {
+  background: rgba(17, 17, 17, 0.25);
+}
+
+/* Reproductor y carrusel en Modo Sol (Petal Reverie + controles negros) */
+[data-theme="sol"] #feed-view,
+[data-theme="sol"] #carousel-view,
+[data-theme="sol"] .feed-device-wrapper,
+[data-theme="sol"] .carousel-device-wrapper,
+[data-theme="sol"] .video-slide,
+[data-theme="sol"] .tiktok-video,
+[data-theme="sol"] .carousel-slide,
+[data-theme="sol"] .carousel-img,
+[data-theme="sol"] .hplayer,
+[data-theme="sol"] .hplayer-stage,
+[data-theme="sol"] .hplayer-video {
+  background-color: #F4C9D6;
+  background: #F4C9D6;
+}
+
+[data-theme="sol"] #feed-view.active,
+[data-theme="sol"] #carousel-view.active {
+  background: radial-gradient(circle at 50% 50%, #F9DCE5 0%, #ECC0CE 100%);
+}
+
+[data-theme="sol"] .feed-device-wrapper,
+[data-theme="sol"] .carousel-device-wrapper {
+  border-color: rgba(17, 17, 17, 0.18);
+  box-shadow: 0 22px 60px rgba(97, 29, 53, 0.22);
+}
+
+[data-theme="sol"] .feed-top-bar,
+[data-theme="sol"] .carousel-top-bar {
+  background: linear-gradient(180deg, rgba(244, 201, 214, 0.88) 0%, rgba(244, 201, 214, 0) 100%);
+}
+
+[data-theme="sol"] .feed-nav-btn:not(.btn-pricing-feed-green),
+[data-theme="sol"] .current-project-badge,
+[data-theme="sol"] .carousel-counter-badge,
+[data-theme="sol"] .carousel-arrow,
+[data-theme="sol"] .hplayer-arrow {
+  background: rgba(255, 246, 249, 0.78);
+  border-color: rgba(17, 17, 17, 0.2);
+  color: #111111 !important;
+  box-shadow: 0 4px 12px rgba(97, 29, 53, 0.12);
+}
+
+[data-theme="sol"] .carousel-project-title,
+[data-theme="sol"] .carousel-caption,
+[data-theme="sol"] .swipe-hint,
+[data-theme="sol"] .hplayer-meta,
+[data-theme="sol"] .hplayer-caption,
+[data-theme="sol"] .hplayer-counter,
+[data-theme="sol"] .feed-empty-state {
+  color: #111111 !important;
+}
+
+[data-theme="sol"] .carousel-bottom-box {
+  background: rgba(255, 246, 249, 0.85);
+  border-color: rgba(17, 17, 17, 0.16);
+  box-shadow: 0 10px 26px rgba(97, 29, 53, 0.16);
+}
+
+[data-theme="sol"] .carousel-dot {
+  background: rgba(17, 17, 17, 0.28);
+}
+
+[data-theme="sol"] .carousel-dot.active {
+  background: #111111;
+}
+
+[data-theme="sol"] .video-progress-bar-container {
+  background: rgba(17, 17, 17, 0.18);
+}
+
+[data-theme="sol"] .video-progress-bar-fill {
+  background: #111111;
+}
+
+
+
