@@ -64,8 +64,10 @@ const CLOUD_VIDEO_URLS = {
     "https://portfolioapp.sofiadenisse-lab.workers.dev/videos/dj-5.mp4"
   ],
 
-  // 9. DJ -> Video Sets (Horizontal 16:9 - Próximos sets de YouTube o MP4)
-  "video-sets": []
+  // 9. DJ -> Video Sets (Horizontal 16:9 - Sets en YouTube)
+  "video-sets": [
+    "https://youtu.be/ByC4U4Jq1k4?si=7zKDIYFIbvZUHlOE"
+  ]
 };
 
 function optimizeCloudVideoUrl(rawUrl) {
@@ -3547,7 +3549,7 @@ function renderHorizontalPlayer(data, container) {
     }
 
     if (ytEmbed) {
-      slot.innerHTML = `<iframe class="hplayer-iframe" src="${ytEmbed}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="width:100%;height:100%;border:0;"></iframe>`;
+      slot.innerHTML = `<iframe class="hplayer-iframe" src="${ytEmbed}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="width:100%;height:100%;border:0;"></iframe>`;
     } else {
       slot.innerHTML = `<video class="hplayer-video" src="${item.url}" controls autoplay playsinline webkit-playsinline preload="auto" ${state.isMuted ? 'muted' : ''}></video>`;
       const video = slot.querySelector('video');
